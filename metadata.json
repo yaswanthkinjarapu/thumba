@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Thumba",
+  "description": "A friendly and intelligent conversational AI assistant powered by Gemini. Engage in natural conversations, ask questions, and get instant, helpful responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
